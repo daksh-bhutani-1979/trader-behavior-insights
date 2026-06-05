@@ -1,0 +1,18 @@
+# Virtual environment 
+.venv/ 
+ 
+# Python cache 
+__pycache__/ 
+*.pyc 
+*.pyo 
+ 
+# Data files (sensitive) 
+data/ 
+*.csv 
+ 
+# Output files 
+analysis_outputs/ 
+ 
+# Environment 
+pyvenv.cfg 
+*.env 
